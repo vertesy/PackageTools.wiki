@@ -1,7 +1,3 @@
-Certainly! Below is a template for a README.md file for your GitHub repository. This README outlines the steps for using the package, particularly focusing on the process of creating a new R package project in RStudio, starting from a GitHub repository, and then utilizing the new function `setupNewPackageFromTemplate` for setting up the package structure.
-
----
-
 # R Package Setup Automation Tool
 
 This tool is designed to streamline the process of setting up a new R package in RStudio, particularly for users who begin by creating a repository on GitHub. It includes a function, `setupNewPackageFromTemplate`, which automates the setup of a new package by copying contents from a predefined template and customizing them for the new package.
@@ -52,11 +48,3 @@ setupNewPackageFromTemplate("MyNewPackage", "~/GitHub/Packages/", "PackageTools"
 ```
 
 This example sets up a new package named "MyNewPackage" using the "PackageTools" template.
-
-## Contributing
-
-Contributions to improve this tool are welcome. Feel free to fork the repository, make changes, and submit pull requests.
-
----
-
-This README template provides a basic structure for documenting the use of your package setup tool. You can modify it to include more specific instructions or additional details as needed for your repository.
